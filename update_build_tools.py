@@ -79,7 +79,7 @@ else:
     listing = os.listdir(args.localDir)
 
 
-buildToolsZipRE = re.compile(r'^sdk-repo-linux-build-tools-.*\.zip$')
+buildToolsZipRE = re.compile(r'^sdk-repo-windows-build-tools-.*\.zip$')
 buildToolsZipFile = None
 for fname in listing:
     if buildToolsZipRE.match(fname):
